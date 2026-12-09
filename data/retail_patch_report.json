@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_kind": "official_retail_metadata",
-  "generated_at_utc": "2026-12-08T13:24:32.107893+00:00",
+  "generated_at_utc": "2026-12-09T15:02:29.650318+00:00",
   "is_fpkg_update_catalog": false,
   "fpkg_compatibility_confirmed": false,
   "downloads_enabled": false,
@@ -35,7 +35,7 @@
     {
       "cusa": "CUSA08032",
       "status": "RETAIL_PATCH_LISTED",
-      "latest_retail_version": "03.87"
+      "latest_retail_version": "03.88"
     },
     {
       "cusa": "CUSA00411",

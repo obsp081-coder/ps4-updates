@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_kind": "official_retail_metadata",
-  "generated_at_utc": "2026-12-15T21:49:41.447855+00:00",
+  "generated_at_utc": "2026-12-16T13:33:48.108439+00:00",
   "is_fpkg_update_catalog": false,
   "fpkg_compatibility_confirmed": false,
   "downloads_enabled": false,
@@ -15,7 +15,7 @@
     {
       "cusa": "CUSA06122",
       "status": "RETAIL_PATCH_LISTED",
-      "latest_retail_version": "02.66"
+      "latest_retail_version": "02.67"
     },
     {
       "cusa": "CUSA57220",
